@@ -10,7 +10,10 @@
        * Explain what application can do.
        * Complete mock-up and web design.
    * **Summary:** 
-
+   * **Retrospective:**
+         We create project repository on Github and connect Heroku also Travis CI, create login sign up page but the problem 
+         that we found is our design do not in the same way,So we meeting again.
+     
 ***
 
 **<u>2nd iteration</u>**
@@ -24,7 +27,11 @@
        * Show login page as web home page and sign-up page.
        * User can login if is authenticated.
    * **Summary:**
-
+   * **Retrospective:** 
+        In this iteration,We do the OAuth part by login with google+ and have registration page for sign up.The problem is 
+        it hard to design with Django-Models and it can not kept the data. So,the backend need to learn more and ask the 
+        experts.
+     
 ***
 
 **<u>3rd iteration</u>**
@@ -38,7 +45,11 @@
    * **Milestones:**
        * Show registration page with form to register.
        * User can register with local account or social account. 
-   * **Summary:**
+   * **Summary:** 
+   * **Retrospective:** 
+          In this iteration,the frontend design create eventlist page and create an entersite(summary page),the backend do 
+          the model,views and others but our work quite slow and did not catch up with the plan,So we are in the hurry.
+
 
 ***
 **<u>4th iteration</u>**
@@ -52,7 +63,9 @@
        * Show evaluation form page.
        * User can create event with customizable evaluation. 
    * **Summary:**
-
+   * **Retrospective:** 
+        In 4th iteration,the frontend change the design and create a new eventlist page. The problem is there are some bugs 
+        so,the backend are fixing them.
 ***
 **<u>5th iteration</u>**
    * **Iteration Date:** 23/11/2019 - 28/11/2019
