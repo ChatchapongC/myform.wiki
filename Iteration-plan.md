@@ -35,7 +35,7 @@
 ***
 
 **<u>3rd iteration</u>**
-   * **Iteration Date:** 11/11/2019 - 15/11/2019
+   * **Iteration Date:** 11/11/2019 - 19/11/2019
    * **Goal:** 
        * _Front-end_ : 
            * Design event list page as index page.
@@ -53,7 +53,7 @@
 
 ***
 **<u>4th iteration</u>**
-   * **Iteration Date:** 16/11/2019 - 22/11/2019
+   * **Iteration Date:** 20/11/2019 - 27/11/2019
    * **Goal:** 
        * _Front-end_ : Complete design create evaluation page for event organizer.
        * _Back-end_ : 
@@ -68,7 +68,7 @@
         so,the backend are fixing them.
 ***
 **<u>5th iteration</u>**
-   * **Iteration Date:** 23/11/2019 - 28/11/2019
+   * **Iteration Date:** 28/11/2019 - 30/11/2019
    * **Goal:** 
        * _Front-end_ : 
            * Complete project lists page to show all project for evaluate.
