@@ -80,8 +80,9 @@
        * Show evaluation summary page.
        * Evaluation management. 
    * **Summary:**
-        In 5th iteration,the frontend create a menu tab bar in every pages and the backend editable event name. The problem 
-        is tab bar doesn't show and the button can't click and finally we get this by edit code in css.
+        In 5th iteration,the frontend create menu tab bar on application (black) there are edit,contact,logout button and 
+        hello user! and the backend editable event name. The problem is tab bar doesn't show and the button can't click and 
+        finally we get this by edit code in css.
 ***
 **<u>6th iteration</u>**
    * **Iteration Date:** 6/12/2019 - 15/12/2019
