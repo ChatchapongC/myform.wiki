@@ -68,7 +68,7 @@
         so,the backend are fixing them.
 ***
 **<u>5th iteration</u>**
-   * **Iteration Date:** 28/11/2019 - 30/11/2019
+   * **Iteration Date:** 28/11/2019 - 5/12/2019
    * **Goal:** 
        * _Front-end_ : 
            * Complete project lists page to show all project for evaluate.
@@ -80,15 +80,18 @@
        * Show evaluation summary page.
        * Evaluation management. 
    * **Summary:**
-
+        In 5th iteration,the frontend create a menu tab bar in every pages and the backend editable event name. The problem 
+        is tab bar doesn't show and the button can't click and finally we get this by edit code in css.
 ***
 **<u>6th iteration</u>**
-   * **Iteration Date:** 29/11/2019 - 3/12/2019
+   * **Iteration Date:** 6/12/2019 - 15/12/2019
    * **Goal:** 
        * Complete fixing bugs and improve the functions.
    * **Milestones:**
        * Application can using well.
    * **Summary:**
+       The frontend add the link to connect the pages and there are some bugs in models,So we fix them.
+
 
 
 
