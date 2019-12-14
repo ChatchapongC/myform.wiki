@@ -68,7 +68,7 @@
         so,the backend are fixing them.
 ***
 **<u>5th iteration</u>**
-   * **Iteration Date:** 28/11/2019 - 5/12/2019
+   * **Iteration Date:** 28/11/2019 - 10/12/2019
    * **Goal:** 
        * _Front-end_ : 
            * Complete project lists page to show all project for evaluate.
@@ -85,7 +85,7 @@
         finally we get this by edit code in css.
 ***
 **<u>6th iteration</u>**
-   * **Iteration Date:** 6/12/2019 - 15/12/2019
+   * **Iteration Date:** 11/12/2019 - 15/12/2019
    * **Goal:** 
        * Complete fixing bugs and improve the functions.
    * **Milestones:**
